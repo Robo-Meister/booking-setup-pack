@@ -1,0 +1,12 @@
+{
+  "type": "booking_event_type",
+  "title": "Hotel Stay",
+  "slug": "hotel-stay",
+  "duration_minutes": 1440,
+  "auto_approve": false,
+  "calendar": "Hotel Reservations Calendar",
+  "booking_mode": "stay",
+  "check_in_time": "15:00",
+  "check_out_time": "11:00",
+  "resource_timezone": "UTC"
+}

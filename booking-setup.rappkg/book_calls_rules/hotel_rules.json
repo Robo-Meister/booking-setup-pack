@@ -1,0 +1,16 @@
+{
+  "type": "book_calls_rules",
+  "calendar": "Hotel Reservations Calendar",
+  "duration": 1440,
+  "availability": {
+    "mon": [{"start": "00:00", "end": "23:59"}],
+    "tue": [{"start": "00:00", "end": "23:59"}],
+    "wed": [{"start": "00:00", "end": "23:59"}],
+    "thu": [{"start": "00:00", "end": "23:59"}],
+    "fri": [{"start": "00:00", "end": "23:59"}],
+    "sat": [{"start": "00:00", "end": "23:59"}],
+    "sun": [{"start": "00:00", "end": "23:59"}]
+  },
+  "cancellation_regulation": "Standard Booking Cancellation Policy",
+  "private": true
+}

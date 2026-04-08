@@ -1,0 +1,13 @@
+{
+  "code": "booking.setup.starter",
+  "name": "Booking Setup Starter",
+  "type": "app",
+  "version": "0.1.0",
+  "publisher": "Robo Meister",
+  "description": "Starter pack with booking event types and booking rules for calendar-linked reservations.",
+  "tags": [
+    "booking",
+    "calendar",
+    "reservations"
+  ]
+}

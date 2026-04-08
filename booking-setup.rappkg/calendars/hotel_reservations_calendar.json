@@ -1,0 +1,6 @@
+{
+  "type": "calendar",
+  "name": "Hotel Reservations Calendar",
+  "external_type": "booking",
+  "external_id": "hotel-reservations"
+}

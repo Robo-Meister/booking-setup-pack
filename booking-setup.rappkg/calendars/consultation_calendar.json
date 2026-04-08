@@ -1,0 +1,6 @@
+{
+  "type": "calendar",
+  "name": "Consultation Calendar",
+  "external_type": "booking",
+  "external_id": "consultation-calendar"
+}

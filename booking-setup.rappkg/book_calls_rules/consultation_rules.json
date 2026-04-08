@@ -1,0 +1,14 @@
+{
+  "type": "book_calls_rules",
+  "calendar": "Consultation Calendar",
+  "duration": 30,
+  "availability": {
+    "mon": [{"start": "09:00", "end": "17:00"}],
+    "tue": [{"start": "09:00", "end": "17:00"}],
+    "wed": [{"start": "09:00", "end": "17:00"}],
+    "thu": [{"start": "09:00", "end": "17:00"}],
+    "fri": [{"start": "09:00", "end": "17:00"}]
+  },
+  "cancellation_regulation": "Standard Booking Cancellation Policy",
+  "private": true
+}

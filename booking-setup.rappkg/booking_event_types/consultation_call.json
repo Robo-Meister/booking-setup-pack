@@ -1,0 +1,10 @@
+{
+  "type": "booking_event_type",
+  "title": "Consultation Call",
+  "slug": "consultation-call",
+  "duration_minutes": 30,
+  "auto_approve": true,
+  "calendar": "Consultation Calendar",
+  "booking_mode": "slot",
+  "resource_timezone": "UTC"
+}
